@@ -1,0 +1,2 @@
+../Src/flash.c:8:6:flash_write_enable	1
+../Src/flash.c:17:6:flash_write	1

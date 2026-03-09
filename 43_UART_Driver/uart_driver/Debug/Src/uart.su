@@ -1,0 +1,4 @@
+../Src/uart.c:7:6:UART2_Init	4	static
+../Src/uart.c:28:6:UART2_SendChar	16	static
+../Src/uart.c:34:6:UART2_SendString	16	static
+../Src/uart.c:42:6:UART2_ReadChar	4	static

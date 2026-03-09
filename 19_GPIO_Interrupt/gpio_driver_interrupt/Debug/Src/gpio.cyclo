@@ -1,0 +1,5 @@
+../Src/gpio.c:4:6:GPIO_EnableClock	3
+../Src/gpio.c:13:6:GPIO_ConfigOutput	1
+../Src/gpio.c:20:6:GPIO_ConfigInput	1
+../Src/gpio.c:26:6:GPIO_Toggle	1
+../Src/gpio.c:32:6:EXTI_Config_PC13	1

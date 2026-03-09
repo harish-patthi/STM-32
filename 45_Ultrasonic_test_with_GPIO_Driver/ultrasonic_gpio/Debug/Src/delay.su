@@ -1,0 +1,2 @@
+../Src/delay.c:3:6:delay_us	24	static
+../Src/delay.c:13:6:delay_ms	16	static

@@ -1,0 +1,3 @@
+../Src/ultrasonic.c:5:6:ultrasonic_trigger	1
+../Src/ultrasonic.c:16:10:ultrasonic_read	3
+../Src/ultrasonic.c:33:9:ultrasonic_distance	1

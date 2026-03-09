@@ -1,0 +1,5 @@
+../Src/gpio.c:3:6:GPIO_EnableClock	4
+../Src/gpio.c:13:6:GPIO_SetMode	1
+../Src/gpio.c:19:6:GPIO_WritePin	2
+../Src/gpio.c:27:6:GPIO_TogglePin	1
+../Src/gpio.c:32:9:GPIO_ReadPin	1

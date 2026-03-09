@@ -1,0 +1,4 @@
+../Core/Src/spi.c:3:6:SPI1_SetSpeedLow	4	static
+../Core/Src/spi.c:9:6:SPI1_SetSpeedHigh	4	static
+../Core/Src/spi.c:15:6:SPI1_Init	8	static
+../Core/Src/spi.c:43:9:SPI1_Transfer	16	static

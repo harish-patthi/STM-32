@@ -1,0 +1,5 @@
+../Src/gpio.c:4:6:GPIO_EnableClock	16	static
+../Src/gpio.c:13:6:GPIO_ConfigOutput	16	static
+../Src/gpio.c:20:6:GPIO_ConfigInput	16	static
+../Src/gpio.c:26:6:GPIO_Toggle	16	static
+../Src/gpio.c:32:6:EXTI_Config_PC13	4	static
